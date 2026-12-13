@@ -1,0 +1,18 @@
+/*    */ package BankingSystem-master.src;
+/*    */ 
+/*    */ 
+/*    */ public class InvalidAmount
+/*    */   extends Exception
+/*    */ {
+/*    */   private static final long serialVersionUID = 1L;
+/*    */   
+/*    */   InvalidAmount(String s) {
+/* 10 */     super(s);
+/*    */   }
+/*    */ }
+
+
+/* Location:              C:\Users\chand\Downloads\BankingSystem-master.zip!\BankingSystem-master\src\InvalidAmount.class
+ * Java compiler version: 11 (55.0)
+ * JD-Core Version:       1.1.3
+ */
